@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GadgetHub</title>
+    <style>
+        body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+#all, #Laptop, #Mobiles {
+    padding: 10px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0d6efd;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#all:hover, #Laptop:hover, #Mobiles:hover {
+    background-color: #084298;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.card {
+    width: 18rem;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+    margin: 10px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+    padding: 10px;
+    background-color: white;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #212529;
+}
+
+.card-text {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 18px;
+    transition: 0.3s;
+}
+
+.card .btn-primary:hover {
+    background-color: #084298;
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-4.1.0.js"
+        integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <button class="btn btn-info" id="all">All</button>
+    <button class="btn btn-info" id="Laptop">Laptop</button>
+    <button class="btn btn-info" id="Mobiles">Mobiles</button>
+    <div class="container">
+        <div class="row">
+           <div class="card Laptop" style="width: 18rem;">
+                <img src="https://cdn.mos.cms.futurecdn.net/MjUjNiFhGnbXb9QU78u8Sc.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Dell-Latitude</h5>
+                    <p class="card-text">Business-grade durability, enterprise security features, and long battery life.
+                    </p>
+                    <a href="#" class="btn btn-primary">See details</a>
+                </div>
+            </div>
+            <div class="card Laptop" style="width: 18rem;">
+                <img src="https://img.drz.lazcdn.com/g/kf/S673157b544c04df9a0386c3102cdb973R.jpg_960x960q80.jpg_.webp"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Lenovo Thinkpad</h5>
+                    <p class="card-text">Lenovo ThinkPad laptops are durable, business-focused machines known for
+                        industry-leading keyboards, enterprise security, and repairability.</p>
+                    <a href="#" class="btn btn-primary">See details</a>
+                </div>
+            </div>
+            <div class="card Laptop" style="width: 18rem;">
+                <img src="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/HP/HP_EliteBook_8_G2a_16/HP_EliteBook8G2a16_main2-JPG-q82-w2560-h.webp"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">HP-ELiteBook</h5>
+                    <p class="card-text">HP EliteBook is a business laptop line built for durability, security, and
+                        office productivity. Models span from older used generations (like the 840 G5–G9) to newer Intel
+                        Core Ultra and G11/G1i releases</p>
+                    <a href="#" class="btn btn-primary">See details</a>
+                </div>
+            </div>
+            <div class="card Mobiles" style="width: 18rem;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfxyfmGJrcjOT2PnFhLMg1m049G7l3Cdx2KA1QBSzEg&s=10"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">IPhone 17 pro max</h5>
+                    <p class="card-text">The Apple iPhone 17 Pro Max (released in September 2025) is Apple's
+                        previous-generation flagship smartphone, featuring a 6.9-inch OLED display, the A19 Pro chip,
+                        and a triple 48MP rear camera system.</p>
+                    <a href="#" class="btn btn-primary">See details</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card Mobiles" style="width: 18rem;">
+                    <img src="https://article.images.consumerreports.org/image/upload/w_1200,c_fill,ar_4:3,g_auto,f_auto,q_auto/v1790182380/prod/content/dam/CRO-images-2026/Electronics/CR-tech-Inlinehero-iphone-18-pro-handson-review-0926"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">IPhone 18 pro max</h5>
+                        <p class="card-text">The Apple iPhone 18 Pro Max (released September 18, 2026) features a
+                            6.9-inch 120Hz OLED display, the 2nm Apple A20 Pro chip, a variable-aperture 48MP main
+                            camera, and starts at Rs. 605,000 (PTA-approved) in Pakistan.</p>
+                        <a href="#" class="btn btn-primary">See details</a>
+                    </div>
+                </div>
+                <div class="card Mobiles" style="width: 18rem;">
+                    <img src="https://images.samsung.com/pk/smartphones/galaxy-s26-ultra/buy/product_color_black_PC.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Galaxy S26 Ultra</h5>
+                        <p class="card-text">The Samsung Galaxy S26 Ultra is Samsung's flagship smartphone released in
+                            early 2026.</p>
+                        <a href="#" class="btn btn-primary">See details</a>
+                    </div>
+                </div>
+
+                <div class="card Mobiles" style="width: 18rem;">
+                    <img src="https://alltech.pk/wp-content/uploads/2024/01/02.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Motorola Moto G77 5G</h5>
+                        <p class="card-text">Motorola does not make a phone named "Pro Max" (that naming belongs to
+                            Apple), though it does offer "Max" and "Pro" models like the Motorola Edge 70 Max, Motorola
+                            Edge 70 Pro, and </p>
+                        <a href="#" class="btn btn-primary">See details</a>
+                    </div>
+                </div>
+
+                <div class="card Mobiles" style="width: 18rem;">>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZJUYiGcOsdhfi-3PcKjHWJg5Wxl7AFRBW1oVLGuznnnIC4nxiFIGq7Y0&s=10"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">OPPO Find X7 Ultra</h5>
+                        <p class="card-text">The OPPO Find X9 Ultra is OPPO's flagship "Ultra" smartphone, featuring a
+                            quad-camera system with dual 200MP sensors, a Snapdragon 8 Elite Gen 5 processor, and a
+                            7,050 mAh battery.</p>
+                        <a href="#" class="btn btn-primary">See details</a>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+      $(document).ready(function () {
+
+    $('#all').click(function () {
+        $('.Laptop, .Mobiles').show();
+    });
+
+    $('#Laptop').click(function () {
+        $('.Mobiles').hide();
+        $('.Laptop').show();
+    });
+
+    $('#Mobiles').click(function () {
+        $('.Laptop').hide();
+        $('.Mobiles').show();
+    });
+
+});
+    </script>
+
+</body>
+
+
+</html>
